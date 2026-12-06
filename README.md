@@ -2,7 +2,8 @@
 
 **Author:** Anum Hanif  
 **Track:** Data Cleaning Track (FemHack 2026)  
-**Repository:** `FEMHACK26-AnumHanif-831276`
+**Repository:** `FEMHACK26-AnumHanif-831276`  
+**Live Streamlit App:** [https://sahulat-data-cleaning-and-insights-dashboard.streamlit.app](https://sahulat-data-cleaning-and-insights-dashboard.streamlit.app)
 
 ---
 
@@ -62,6 +63,5 @@ This project cleans and standardizes three messy **Sahulat** CSV datasets—cust
 * `sahulat_cleaning.ipynb` — Step-by-step cleaning notebook, summary table, chart generation (`charts/chart1_top_areas.png`, `charts/chart2_payment_methods.png`, `charts/chart3_payment_amounts.png`), `clean_amount_series` test cases, and pipeline flowchart (`charts/flowchart.png`).
 * `cleaned_data/` — Exported datasets (`customers_cleaned.csv`, `bookings_cleaned.csv`, `payments_cleaned.csv`).
 * `charts/` — Saved visualizations (`chart1_top_areas.png`, `chart2_payment_methods.png`, `chart3_payment_amounts.png`, and `flowchart.png`).
-* `app.py` — Interactive Streamlit dashboard displaying KPI metrics, before-and-after cleaning summary, all three charts with insights, row-limited data previews, and CSV download buttons.
+* `app.py` — Interactive Streamlit dashboard ([Live App](https://sahulat-data-cleaning-and-insights-dashboard.streamlit.app)) displaying KPI metrics, before-and-after cleaning summary, all three charts with insights, row-limited data previews, and CSV download buttons.
 * `Sahulat Data Cleaning Pipeline.pptx` (and exported PDF) — Presentation deck covering raw data overview, pipeline & flowchart, cleaning summary, key insights, error handling/test cases, and live app.
-```[cite: 8, 9]
